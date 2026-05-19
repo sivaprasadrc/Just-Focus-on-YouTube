@@ -1,0 +1,25 @@
+{
+    "manifest_version": 3,
+    "name": "Just Focus YouTube",
+    "version": "1.0.0",
+     "description": "Professional YouTube productivity extension",
+     "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://*.youtube.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background/background.js"
+  },
+   "content_scripts": [
+    {
+      "matches": ["https://*.youtube.com/*"],
+      "js": ["src/content/content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "src/popup/popup.html"
+  }
+}
