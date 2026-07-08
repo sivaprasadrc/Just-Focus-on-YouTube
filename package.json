@@ -1,7 +1,7 @@
 {
   "name": "justfocusyoutube",
   "version": "1.0.0",
-  "description": "",
+  "description": "Mutation Observer\r START SCRIPT\r │\r ├── print startup message\r │\r ├── define checkAdState()\r │\r ├── create observer\r │\r ├── start observing DOM\r │\r └── WAIT...",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -9,5 +9,16 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sivaprasadrc/JustFocusYouTube.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sivaprasadrc/JustFocusYouTube/issues"
+  },
+  "homepage": "https://github.com/sivaprasadrc/JustFocusYouTube#readme",
+  "devDependencies": {
+    "vite": "^8.1.0"
+  }
 }

@@ -18,3 +18,11 @@ START SCRIPT
      checkAdState() runs
             ↓
      logs appear
+
+
+What i learnt
+Browser events
+The HTML5 video API
+DOM mutations
+Timing and race conditions
+State management across reloads    
